@@ -1,5 +1,7 @@
 # Lei nº 13.146, de 2015 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 13.146, de 6 de julho de 2015 (institui a Lei Brasileira de Inclusão da Pessoa com Deficiência — Estatuto da Pessoa com Deficiência) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-13146-2015-Estatuto-Pessoa-Com-Deficiencia/
